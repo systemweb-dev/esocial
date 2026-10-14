@@ -6,6 +6,9 @@ Updates should follow the [Keep a CHANGELOG](http://keepachangelog.com/) princip
 
 ## Unreleased
 
+### Added
+- Apply the S-1.3 XSD package of 2026-12-14 (NT 07/2026 rev., item 3.5, and NT 08/2026, item 3.3): S-1000 optional `indSiafi` (`S`); S-1010 `codIncCP` accepts 23, 24, 27 and 28 (paternity pay).
+
 ## 2.2.0 - 2026-11-29
 
 ### Added
