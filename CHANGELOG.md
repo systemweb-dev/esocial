@@ -6,6 +6,14 @@ Updates should follow the [Keep a CHANGELOG](http://keepachangelog.com/) princip
 
 ## Unreleased
 
+## 2.2.0 - 2026-11-29
+
+### Added
+- Apply the S-1.3 XSD package of 2026-12-01 (NT 08/2026, item 3.2): S-2200 and S-2206 `tpJornada` accepts 13 to 19. The government restricts the values by date: from 2026-12-16 on only 2, 7, 9 and 13 to 19; before 2026-12-01, 13 to 19 are refused.
+
+### Fixed
+- S-2200/S-2206 JSON schemas: `tpJornada` outside the XSD values (8 and, in S-2206, 1) is refused before building.
+
 ## 2.1.0 - 2026-11-11
 
 ### Added
